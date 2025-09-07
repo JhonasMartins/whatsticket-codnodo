@@ -1,7 +1,7 @@
 # 🚀 Codnodo Studio - WhatsApp Business Platform
 
 <div align="center">
-  <img src="https://codnodo.com/logo.png](https://app.codnodo.com/" alt="Codnodo Studio Logo" width="200"/>
+  <img src="https://codnodo.com/logo.png"/>
   
   [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
   [![Node.js](https://img.shields.io/badge/node-%3E%3D%2016.0.0-brightgreen)](https://nodejs.org/)
