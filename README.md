@@ -1,7 +1,7 @@
 # 🚀 Codnodo Studio - WhatsApp Business Platform
 
 <div align="center">
-  <img src="https://codnodo.com/logo.png"/>
+  <img src="https://codnodo.com/logo.png" alt="Codnodo Studio Logo" width="200"/>
   
   [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
   [![Node.js](https://img.shields.io/badge/node-%3E%3D%2016.0.0-brightgreen)](https://nodejs.org/)
@@ -9,113 +9,113 @@
   [![TypeScript](https://img.shields.io/badge/typescript-4.x-blue)](https://www.typescriptlang.org/)
 </div>
 
-## 📋 Sobre o Projeto
+## 📋 About the Project
 
-O **Codnodo Studio** é uma plataforma completa de atendimento via WhatsApp Business, desenvolvida para empresas que desejam otimizar seu atendimento ao cliente através de automação inteligente e gestão eficiente de conversas.
+**Codnodo Studio** is a complete WhatsApp Business customer service platform, designed for companies that want to optimize their customer service through intelligent automation and efficient conversation management.
 
-### ✨ Principais Funcionalidades
+### ✨ Key Features
 
-- 💬 **Multi-atendimento WhatsApp** - Gerencie múltiplas contas WhatsApp Business
-- 🤖 **Chatbots Inteligentes** - Automação de respostas com IA
-- 👥 **Gestão de Equipes** - Controle de acesso e permissões
-- 📊 **Dashboard Analytics** - Relatórios detalhados de performance
-- 🎯 **Campanhas de Marketing** - Envio em massa personalizado
-- 📱 **Interface Responsiva** - Acesso via web, mobile e desktop
-- 🔒 **Segurança Avançada** - Criptografia end-to-end
-- 🌐 **Multi-idiomas** - Suporte a português, inglês e espanhol
+- 💬 **Multi-WhatsApp Support** - Manage multiple WhatsApp Business accounts
+- 🤖 **Intelligent Chatbots** - AI-powered response automation
+- 👥 **Team Management** - Access control and permissions
+- 📊 **Analytics Dashboard** - Detailed performance reports
+- 🎯 **Marketing Campaigns** - Personalized bulk messaging
+- 📱 **Responsive Interface** - Access via web, mobile and desktop
+- 🔒 **Advanced Security** - End-to-end encryption
+- 🌐 **Multi-language** - Support for Portuguese, English and Spanish
 
-## 🛠️ Tecnologias Utilizadas
+## 🛠️ Technologies Used
 
 ### Backend
-- **Node.js** - Runtime JavaScript
-- **TypeScript** - Tipagem estática
-- **Express.js** - Framework web
-- **Sequelize** - ORM para banco de dados
-- **Socket.io** - Comunicação em tempo real
-- **JWT** - Autenticação segura
-- **Multer** - Upload de arquivos
+- **Node.js** - JavaScript runtime
+- **TypeScript** - Static typing
+- **Express.js** - Web framework
+- **Sequelize** - Database ORM
+- **Socket.io** - Real-time communication
+- **JWT** - Secure authentication
+- **Multer** - File upload handling
 
 ### Frontend
-- **React** - Biblioteca de interface
-- **Material-UI** - Componentes de design
-- **Axios** - Cliente HTTP
-- **Chart.js** - Gráficos e visualizações
-- **i18next** - Internacionalização
+- **React** - UI library
+- **Material-UI** - Design components
+- **Axios** - HTTP client
+- **Chart.js** - Charts and visualizations
+- **i18next** - Internationalization
 
-### Banco de Dados
-- **MySQL** - Banco principal
-- **Redis** - Cache e sessões
+### Database
+- **MySQL** - Primary database
+- **Redis** - Cache and sessions
 
-## 🚀 Instalação e Configuração
+## 🚀 Installation and Setup
 
-### Pré-requisitos
+### Prerequisites
 
 - Node.js >= 16.0.0
 - MySQL >= 8.0
 - Redis >= 6.0
 - Git
 
-### 1. Clone o Repositório
+### 1. Clone the Repository
 
 ```bash
 git clone git@github.com:JhonasMartins/whatsticket-codnodo.git
 cd whatsticket-codnodo
 ```
 
-### 2. Configuração do Backend
+### 2. Backend Setup
 
 ```bash
 cd backend
 npm install
 ```
 
-#### Configurar Variáveis de Ambiente
+#### Configure Environment Variables
 
 ```bash
 cp .env.example .env
 ```
 
-Edite o arquivo `.env` com suas configurações:
+Edit the `.env` file with your configurations:
 
 ```env
 # Database
 DB_HOST=localhost
 DB_USER=root
-DB_PASS=sua_senha
+DB_PASS=your_password
 DB_NAME=codnodo_db
 
 # JWT
-JWT_SECRET=seu_jwt_secret_super_seguro
-JWT_REFRESH_SECRET=seu_refresh_secret
+JWT_SECRET=your_super_secure_jwt_secret
+JWT_REFRESH_SECRET=your_refresh_secret
 
 # Redis
 REDIS_URI=redis://localhost:6379
 
 # WhatsApp
-WHATSAPP_SESSION_SECRET=sua_session_secret
+WHATSAPP_SESSION_SECRET=your_session_secret
 ```
 
-#### Executar Migrações
+#### Run Migrations
 
 ```bash
 npx sequelize-cli db:migrate
 npx sequelize-cli db:seed:all
 ```
 
-#### Iniciar o Backend
+#### Start the Backend
 
 ```bash
 npm run dev
 ```
 
-### 3. Configuração do Frontend
+### 3. Frontend Setup
 
 ```bash
 cd ../frontend
 npm install
 ```
 
-#### Configurar Variáveis de Ambiente
+#### Configure Environment Variables
 
 ```bash
 cp .env.example .env
@@ -126,111 +126,111 @@ REACT_APP_BACKEND_URL=http://localhost:8080
 REACT_APP_HOURS_CLOSE_TICKETS_AUTO=24
 ```
 
-#### Iniciar o Frontend
+#### Start the Frontend
 
 ```bash
 npm start
 ```
 
-## 🐳 Docker (Opcional)
+## 🐳 Docker (Optional)
 
 ```bash
 docker-compose up -d
 ```
 
-## 📱 Uso da Plataforma
+## 📱 Platform Usage
 
-### Acesso Inicial
+### Initial Access
 
-1. Acesse `http://localhost:3000`
-2. Faça login com as credenciais padrão:
+1. Access `http://localhost:3000`
+2. Login with default credentials:
    - **Email:** admin@codnodo.com
-   - **Senha:** 123456
+   - **Password:** 123456
 
-### Configuração do WhatsApp
+### WhatsApp Configuration
 
-1. Vá para **Configurações > Conexões**
-2. Clique em **Nova Conexão**
-3. Escaneie o QR Code com seu WhatsApp Business
-4. Aguarde a sincronização
+1. Go to **Settings > Connections**
+2. Click **New Connection**
+3. Scan the QR Code with your WhatsApp Business
+4. Wait for synchronization
 
-### Criação de Chatbots
+### Creating Chatbots
 
-1. Acesse **Chatbots > Novo Bot**
-2. Configure as mensagens automáticas
-3. Defina os fluxos de conversa
-4. Ative o bot na conexão desejada
+1. Access **Chatbots > New Bot**
+2. Configure automatic messages
+3. Define conversation flows
+4. Activate the bot on the desired connection
 
-## 📊 Estrutura do Projeto
+## 📊 Project Structure
 
 ```
 codnodo-studio/
-├── backend/                 # API e lógica de negócio
+├── backend/                 # API and business logic
 │   ├── src/
-│   │   ├── controllers/     # Controladores da API
-│   │   ├── models/          # Modelos do banco de dados
-│   │   ├── services/        # Lógica de negócio
-│   │   ├── routes/          # Rotas da API
-│   │   └── utils/           # Utilitários
+│   │   ├── controllers/     # API controllers
+│   │   ├── models/          # Database models
+│   │   ├── services/        # Business logic
+│   │   ├── routes/          # API routes
+│   │   └── utils/           # Utilities
 │   └── package.json
-├── frontend/                # Interface do usuário
+├── frontend/                # User interface
 │   ├── src/
-│   │   ├── components/      # Componentes React
-│   │   ├── pages/           # Páginas da aplicação
-│   │   ├── services/        # Serviços de API
-│   │   └── utils/           # Utilitários
+│   │   ├── components/      # React components
+│   │   ├── pages/           # Application pages
+│   │   ├── services/        # API services
+│   │   └── utils/           # Utilities
 │   └── package.json
 └── README.md
 ```
 
-## 🔧 Scripts Disponíveis
+## 🔧 Available Scripts
 
 ### Backend
 ```bash
-npm run dev          # Desenvolvimento com hot reload
-npm run build        # Build para produção
-npm start           # Iniciar em produção
-npm run test        # Executar testes
+npm run dev          # Development with hot reload
+npm run build        # Production build
+npm start           # Start in production
+npm run test        # Run tests
 ```
 
 ### Frontend
 ```bash
-npm start           # Servidor de desenvolvimento
-npm run build       # Build para produção
-npm test           # Executar testes
+npm start           # Development server
+npm run build       # Production build
+npm test           # Run tests
 ```
 
-## 🤝 Contribuição
+## 🤝 Contributing
 
-1. Faça um fork do projeto
-2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
-3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
-4. Push para a branch (`git push origin feature/AmazingFeature`)
-5. Abra um Pull Request
+1. Fork the project
+2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
-## 📄 Licença
+## 📄 License
 
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
-## 📞 Suporte
+## 📞 Support
 
 - **Email:** contato@codnodo.com
 - **WhatsApp:** +55 11 9 3230-0536
 - **Website:** [https://codnodo.com](https://codnodo.com)
-- **Documentação:** [https://docs.codnodo.com](https://docs.codnodo.com)
+- **Documentation:** [https://docs.codnodo.com](https://docs.codnodo.com)
 
 ## 🎯 Roadmap
 
-- [ ] Integração com Instagram Direct
-- [ ] Suporte a Telegram
-- [ ] IA Avançada para respostas
-- [ ] App Mobile nativo
-- [ ] Integração com CRM
-- [ ] API Webhooks
+- [ ] Instagram Direct integration
+- [ ] Telegram support
+- [ ] Advanced AI for responses
+- [ ] Native mobile app
+- [ ] CRM integration
+- [ ] Webhooks API
 
 ---
 
 <div align="center">
-  <p>Desenvolvido com ❤️ pela equipe <strong>Codnodo Studio</strong></p>
-  <p>© 2025 Codnodo Studio. Todos os direitos reservados.</p>
+  <p>Developed with ❤️ by the <strong>Codnodo Studio</strong> team</p>
+  <p>© 2025 Codnodo Studio. All rights reserved.</p>
 </div>
